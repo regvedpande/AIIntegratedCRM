@@ -1,8 +1,21 @@
+![AI Integrated CRM — CUSTOMER RELATIONSHIP MANAGEMENT](docs/portfolio/cover.svg)
+
 # AI Integrated CRM
 
-**.NET · Blazor · EF Core · Applied AI**
+`.NET` &nbsp; `Blazor` &nbsp; `EF Core` &nbsp; `Applied AI`
 
 A layered customer relationship management portfolio project exploring AI assistance alongside business workflows, with separate API, domain, application, infrastructure and presentation projects.
+
+[Architecture](#architecture) · [Run locally](#run-locally) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Architecture showcase | What to explore |
+| :--- | :--- |
+| **Domain and application layers** | Blazor client |
+| **AI integration** | See the implementation and project-specific notes below. |
 
 ## Architecture
 
@@ -36,3 +49,7 @@ dotnet test tests/AIIntegratedCRM.UnitTests/AIIntegratedCRM.UnitTests.csproj
 ```
 
 AI results and role/tenant enforcement should be independently validated before production deployment. Use synthetic customer data.
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
